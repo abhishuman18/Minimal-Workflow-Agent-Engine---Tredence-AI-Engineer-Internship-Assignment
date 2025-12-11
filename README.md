@@ -210,5 +210,8 @@ The CLI demo (python -m app.run_demo) provides a clean, reproducible execution p
 🙌 Acknowledgements
 
 This project was developed as part of the Tredence AI Engineering Internship Assignment.
+Developer: Abhishuman Roy (abhishuman18)
+
+
 
 Feel free to explore, test, and extend the workflow engine!
